@@ -1,6 +1,1 @@
-import os
 
-GEMINI_API_KEY = "AIzaSyDan6CyR_XB2gEeagKz-vIFv7980Fzkqwk"
-NEWS_API_KEY = "18a19ebf08814e9c84c0d15016363a04"
-
-REPORT_PATH = "reports/"
