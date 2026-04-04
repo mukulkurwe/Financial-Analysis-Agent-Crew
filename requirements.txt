@@ -1,0 +1,10 @@
+autogen
+yfinance
+pandas
+matplotlib
+streamlit
+fpdf2
+vaderSentiment
+requests
+google-generativeai
+plotly
